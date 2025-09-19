@@ -12,6 +12,8 @@ import {
   Users,
   Building2,
   Loader2,
+  Github,
+  Linkedin,
 } from "lucide-react";
 
 // Import shadcn components
@@ -99,15 +101,38 @@ export default function TeamFinderPage() {
   }, [teammates, teammateSearch]);
 
   return (
-    <div className="min-h-screen bg-background">
+    <div className="font-inter min-h-screen bg-background">
       <div className="container mx-auto px-4 py-12">
         {/* Header with theme toggle */}
         <div className="flex items-center justify-between mb-12">
           <div>
             <h1 className="text-3xl md:text-4xl font-bold mb-2">Team Finder</h1>
-            <p className="text-muted-foreground">
+            <p className="text-muted-foreground mb-3">
               Find your next team or showcase your skills.
             </p>
+            <div className="flex items-center gap-2 text-sm text-muted-foreground">
+              <span>Made by Mohikshit Ghorai</span>
+              <div className="flex items-center gap-2 ml-2">
+                <a
+                  href="https://linkedin.com/in/mohikshitghorai"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="flex items-center justify-center w-6 h-6 rounded-md hover:bg-primary/10 hover:text-primary transition-colors"
+                  aria-label="LinkedIn"
+                >
+                  <Linkedin className="h-4 w-4" />
+                </a>
+                <a
+                  href="https://github.com/psycocodes"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="flex items-center justify-center w-6 h-6 rounded-md hover:bg-primary/10 hover:text-primary transition-colors"
+                  aria-label="GitHub"
+                >
+                  <Github className="h-4 w-4" />
+                </a>
+              </div>
+            </div>
           </div>
           <ThemeToggle />
         </div>
